@@ -1,1 +1,1 @@
-worker: python ./VDS5eylul.py
+web: python VDS5eylul.py
